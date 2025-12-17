@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dll
+
+# Environments
+.env
+.env.*
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Training/artifacts
+wandb/
+logs/
+results/
+tmp/
+*.log
+
+# Models (keep folder, ignore large binaries)
+models/*.pth
+models/*.pt
+models/*.ckpt
+models/*.bin
+
+# Data (keep metadata)
+data/raw/
+data/processed/
+data/**/*.zip
+data/**/*.tar.gz
+data/**/*.nii*
+data/**/*.dcm
+!data/metadata.csv
+
+# OS
+.DS_Store
+Thumbs.db
